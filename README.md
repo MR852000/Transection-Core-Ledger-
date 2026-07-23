@@ -9,7 +9,7 @@ A full-stack ledger system: **Django REST Framework** (persistence, auth, admin)
 ```
                     ┌─────────────────────┐
                     │   ReactPy Frontend   │  :8002
-                    │  (Python, no JS/npm) │
+                    │  (Python, Reactpy │
                     └──────────┬───────────┘
                                │ HTTP
                  ┌─────────────┴─────────────┐
